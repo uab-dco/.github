@@ -5,8 +5,8 @@
 <h1 align="center">Data Compression Observatory</h1>
 
 <p align="center">
-  The DCO is a platform for researchers, practitioners and users of data compression<br>
-  with the goal of improving the state of the art, facilitating its best usage and making experiments reproducible.<br>
+  The DCO is a platform for researchers, practitioners and users of data compression.<br>
+  Its goal is to improve the state of the art, facilitate its best usage and make experiments reproducible.<br>
   It places special focus on remote sensing compression, in particular onboard algorithms.
 </p>
 
@@ -20,9 +20,9 @@
 A Python library for data compression experiments, and for the papers that report them.
 [Code](https://github.com/uab-dco/experiment-notebook)
 
-**openCCSDS**.
+**[openCCSDS](https://uab-dco.github.io/open_ccsds/)**.
 Open, compliant C++ HLS implementations of the CCSDS data compression standards.
-<!-- Add once published: [Documentation](https://uab-dco.github.io/open_ccsds/) · [Code](https://github.com/uab-dco/open_ccsds) -->
+[Code](https://github.com/uab-dco/open_ccsds)
 
 ## Joining
 
